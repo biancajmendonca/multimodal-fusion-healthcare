@@ -1,0 +1,5 @@
+(title-abs-key(multimodal OR "data fusion" OR "data integration" OR longitudinal)
+AND title-abs-key("time dependence" OR temporal)
+AND title-abs-key(transformer OR "artificial intelligence" OR "attention mechanism" OR "deep learning" OR "machine learning" OR "neural networks")
+AND title-abs-key(healthcare OR EHR OR EMR OR clinical OR "electronic health records" OR "electronic medical record" OR health)
+AND title-abs-key("evaluation metrics" OR "AUC" OR "F1-score" OR "accuracy" OR "precision" OR "sensitivity" OR "specificity" OR "validation"))
