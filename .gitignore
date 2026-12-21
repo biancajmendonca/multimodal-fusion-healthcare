@@ -1,0 +1,22 @@
+# Answer keys — expected decisions. Never commit.
+calibration_mapping_privado.xlsx
+Calibracao_Revisora_*.xlsx
+*privado*
+*answer_key*
+
+# Raw master sheet: 2,773 third-party abstracts (4.5M chars)
+Dados_completo_VF.xlsx
+
+# Deposited workbook is tracked explicitly
+!calibration/calibration_reconciliation_40.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / Office
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
