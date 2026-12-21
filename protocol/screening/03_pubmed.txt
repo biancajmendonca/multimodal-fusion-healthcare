@@ -1,5 +1,0 @@
-(multimodal[Title/Abstract] OR "data fusion"[Title/Abstract] OR "data integration"[Title/Abstract] OR longitudinal[Title/Abstract])
-AND ("time dependence"[Title/Abstract] OR temporal[Title/Abstract])
-AND (transformer[Title/Abstract] OR "artificial intelligence"[Title/Abstract] OR "attention mechanism"[Title/Abstract] OR "deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract] OR "neural networks"[Title/Abstract])
-AND (healthcare[Title/Abstract] OR EHR[Title/Abstract] OR EMR[Title/Abstract] OR clinical[Title/Abstract] OR "electronic health records"[Title/Abstract] OR "electronic medical record"[Title/Abstract] OR health[Title/Abstract])
-AND ("evaluation metrics"[Title/Abstract] OR "AUC"[Title/Abstract] OR "F1-score"[Title/Abstract] OR "accuracy"[Title/Abstract] OR "precision"[Title/Abstract] OR "sensitivity"[Title/Abstract] OR "specificity"[Title/Abstract] OR "validation"[Title/Abstract])
