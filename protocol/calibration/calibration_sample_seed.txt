@@ -1,0 +1,10 @@
+# Calibration sample - draw parameters
+# Study: Multimodal Data Fusion in Healthcare (systematic mapping)
+# Codebook version in force at the moment of the draw: 2.0
+# Date of the draw: 14 December 2026
+# Stratification: 10 clearly eligible / 10 clearly ineligible / 20 borderline
+# Random seed: 20261214
+# Draw procedure: stratified random draw within each stratum; borderline
+# records drawn one per canonical type, with repetitions from the types
+# occurring most often in the corpus (see Section 12.2 and Section 14 of
+# the codebook v2.1 for the executed draw and its deviation).
