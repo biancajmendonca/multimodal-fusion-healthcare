@@ -43,9 +43,13 @@ would defeat the operational blinding described in Section 13.1 of the codebook.
 
 | Directory | Content | Deposited |
 |---|---|---|
-| `screening/` | `decisions_round1.csv`, `decisions_round2.csv`, `screening_reconciliation.csv`, `duplicate_map.csv`, `exclusion_reasons.csv` | after the second round |
+| `screening/` | `decisions_round1.csv`, `decisions_round2.csv`, `screening_reconciliation.csv`, `duplicate_map.csv`, `exclusion_reasons.csv`, `code_dictionary_round1.csv` | after the second round |
 | `quality/` | `quality_scores.csv` | after the quality assessment |
 | `analysis/` | notebooks, source, environment, outputs, figures | after the synthesis |
+
+Round 1 used the CE coding of the qualification chapter; `code_dictionary_round1.csv`
+maps each CE code to its meaning and to the corresponding X code of v2.x, and
+documents the four additional reasons recorded at full-text reading (FT1–FT4).
 
 ## Deduplication rule
 
