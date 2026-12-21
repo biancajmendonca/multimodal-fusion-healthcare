@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Multimodal Data Fusion in Healthcare: A Systematic Mapping of Architectures, Strategies, and Challenges — Codebook version 2.1"
+message: "If you use this protocol, cite it as below."
+authors:
+  - family-names: Mendonça
+    given-names: Bianca J.
+    affiliation: "Centro Universitário FEI"
+    orcid: "https://orcid.org/0000-0002-6992-2105"
+  - family-names: Bergamasco
+    given-names: Leila C. C.
+    affiliation: "Centro Universitário FEI"
+version: "2.1"
+date-released: 2026-12-17
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.17605/OSF.IO/6CSXK
+    description: "OSF registration DOI, identifier of record for all versions"
